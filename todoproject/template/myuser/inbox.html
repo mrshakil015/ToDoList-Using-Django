@@ -21,7 +21,8 @@
      <div class="col-sm-12">
       <div class="card card-table">
         <div class="card-header">
-           <h4 class="page-title"><strong>{{i.TaskName}}</strong></h4>
+           <span class="btn btn-primary btn-sm">{{forloop.counter}}</span>
+           <span class="page-title"><strong>{{i.TaskName}}</strong></span><br>
            <span><i class="fas fa-calendar-day"></i><strong> Create Date:</strong> {{i.Created_at}}</span>
            <span><i class="fas fa-calendar-plus"></i><strong> Due Date:</strong> {{i.DueDate}}</span>
 
